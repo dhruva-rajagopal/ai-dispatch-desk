@@ -157,7 +157,7 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
 | `docs/adr/` | Architecture Decision Records: short notes on *why* we chose something |
 | `.github/workflows/` | GitHub Actions: `ci.yml` (every push/PR) and `demo-run.yml` (daily + manual) |
 
-## Roadmap (5 sessions; sessions 2-5 are a proposal)
+## Roadmap
 1. **Done:** project memory, folders, synthetic data, placeholder README.
 2. **Done:** intake agent (mock mode): greet, ask for missing details, route via the knowledge base,
    priority, draft ticket. Scorecard: team 20/20, priority 20/20, first reply under 60s 20/20;
@@ -169,7 +169,22 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
 4. **Done:** GitHub Actions CI (all evals gate the run; report on the job summary; artifact), daily +
    manual demo run, Teams-style demo page (`docs/demo/index.html`) for GitHub Pages, CI badge.
    20 tests on Python 3.9 and 3.15.
-5. Live-mode switch (Claude API for the language parts, no keys in the repo), final README.
+5. **Done:** final reviewer README (for hiring managers and interviewers, not developers): context line,
+   live demo + screenshot, business problem, results table, Mermaid architecture, how it works, guardrails,
+   evaluation (dev vs holdout), cost, production roadmap, run commands, repo map, author.
+6. *Later:* live mode with the Claude API for the language parts only (a `ClaudeBrain` with the same methods
+   as `MockBrain`; no keys in the repo; measure cost per conversation and re-run the dev + holdout evals).
+
+## README rules (session 5)
+- `README.md` is written for **reviewers (hiring managers, interviewers), not developers**: the first two
+  screens must make sense without reading code.
+- Use **only real numbers** from the latest `reports/run_summary.md` and test output; label them
+  "simulated on synthetic data". If results change, update the README results table to match.
+- The context line is fixed wording from the owner: "Clean-room rebuild, on 100% synthetic data, of an agentic
+  AI pattern I led in production for a global client's 24x7 IT dispatch desk. No client code, data or names are used."
+- Live-mode cost stays "to be measured" until it has really been measured; never invent numbers.
+- Screenshot: `docs/images/demo.png` (owner-supplied; it has a stray browser-extension button at the top right,
+  so a clean replacement was offered but not yet accepted).
 
 ## Handy commands
 - Rebuild the roster: `python3 data/generate_roster.py`
