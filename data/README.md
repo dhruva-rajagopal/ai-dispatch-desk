@@ -62,3 +62,20 @@ expected answers to grade the agent.
 
 Mix: 2 bare greetings, 3 vague, 10 detailed, 1 P1 outage, 2 at handover times, 1 where nobody
 acknowledges, 1 service request. Expected priorities: 1 x P1, 4 x P2, 5 x P3, 5 x P4, 5 to be asked.
+
+---
+
+## followups.csv: the pretend user's answers
+Some pings can't be finished from the first message alone (e.g. "hi", "cant login"). The agent asks
+questions, and this file holds the replies a real user might type, so every test conversation can
+finish without a human.
+
+| Column | Meaning |
+|---|---|
+| `ping_id` | Which test ping this reply belongs to |
+| `asked_field` | What the agent asked about: `issue`, `application`, `impact` or `urgency` |
+| `user_reply` | What the user says back, in their own words (never the team name) |
+
+Name and site answers come from `test_pings.csv` (`sender_name`, `site_country`). If the agent asks
+something that isn't scripted here, the pretend user replies "I'm not sure, sorry." That tests the
+agent's safety net.

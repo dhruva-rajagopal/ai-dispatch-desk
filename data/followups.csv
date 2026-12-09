@@ -1,0 +1,19 @@
+ping_id,asked_field,user_reply
+PING001,issue,The Field Sales App crashes every time I try to submit an order.
+PING001,application,"The Field Sales App, the one we use for taking orders."
+PING001,impact,Just me as far as I know.
+PING001,urgency,"I'm writing the orders on paper for now, so I can manage."
+PING002,issue,"I can't log in to the Citrix gateway, it says my session has expired."
+PING002,application,The Citrix gateway for remote access.
+PING002,impact,About 8 of us on the night shift.
+PING002,urgency,"We can't work at all, there is no workaround."
+PING003,application,"AcmeMail, in Outlook."
+PING003,impact,"Only me, my colleagues are fine."
+PING003,urgency,"It's annoying, but I can use webmail for now."
+PING004,application,"It's HarvestERP, posting an invoice takes several minutes."
+PING004,impact,"The whole accounts payable team, around 25 people."
+PING004,urgency,"It's slow, but it still works."
+PING016,application,It's my laptop login - it says my account is locked.
+PING016,impact,Only me.
+PING016,urgency,I can't do any work until it's fixed.
+PING020,application,"Site WAN Links, I think - websites are slow too, not just Teams."

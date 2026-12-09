@@ -44,8 +44,8 @@ being away from the desk).
 | Output | mock ServiceNow-style ticket as JSON, IDs like `INC0010001` |
 
 ### Priority matrix (impact x urgency)
-- **Impact:** Low = 1-4 users · Medium = 5-50 users or one team · High = 51+ users, a whole site, or external customers
-- **Urgency:** Low = can wait / no deadline · Medium = degraded, workaround exists · High = work stopped, no workaround, or a hard deadline today
+Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`, `IMPACT_WORD_RULES`,
+`URGENCY_RULES`). Checked against `expected_priority` in `data/test_pings.csv` by the evals.
 
 | Impact \ Urgency | High | Medium | Low |
 |---|---|---|---|
@@ -53,30 +53,70 @@ being away from the desk).
 | **Medium** | P2 | P3 | P4 |
 | **Low**    | P3 | P4 | P4 |
 
-### Assumptions made in session 1 (to confirm with the owner)
-- "One team lead per shift" means **one lead for the whole desk** per shift, not one per team.
-- The roster also includes **one human dispatcher per shift**, so the fallback has someone to alert.
-- The roster stores nominal shift times. The **outgoing shift stays 30 minutes extra** (overlap windows
-  06:00-06:30, 14:00-14:30, 22:00-22:30). During the overlap, new tickets go to the **incoming** shift
-  and the outgoing shift is the backup.
-- Night shift rows are dated by the day the shift **starts** (22:00 on that date to 06:00 the next day).
+**Impact** (how many people):
+1. A stated number wins: 1-4 people = Low, 5-50 = Medium, 51+ = High ("300 users", "6 of us", "team of 10").
+2. Otherwise, words: "whole/entire/all + plant/site/office..." or "all customers" = High;
+   "some customers/users" or "our/the ... team" = Medium; "only me", "my laptop", "nobody affected",
+   "new joiner" = Low.
+3. Otherwise unknown, so the agent asks.
+
+**Urgency** (checked in this order, first match wins):
+1. Low: "not urgent", "no rush", "just letting you know"
+2. High: "urgent", "down", "outage", "no workaround", "nobody can", "tonight", a deadline today ("before 02:00")
+3. Medium: a workaround or degraded service ("workaround", "for now", "manually", "still works", "slow")
+4. High: work stopped ("blocked", "cannot", "can't", "stopped")
+5. Low: a deadline on a later day ("by Friday", "starts on Monday") or a request ("please give...")
+6. Otherwise unknown, so the agent asks.
+
+## Confirmed decisions (owner, session 2)
+- **One team lead per shift** covers the whole desk (not one per team).
+- **One human dispatcher per shift** is the first fallback contact.
+- **Handover:** the outgoing shift stays 30 minutes extra (overlap windows 06:00-06:30, 14:00-14:30,
+  22:00-22:30). During the overlap, **new tickets go to the incoming shift**; the outgoing shift is backup.
+- **Night shift is dated by the day it starts** (22:00 on that date to 06:00 the next day).
+- **Ask, don't guess** (docs/adr/0002): the agent commits to a team or priority only with clear evidence;
+  otherwise it asks. After 2 unanswered asks it creates the ticket anyway, flagged for the dispatcher.
+- Name and site come from the **chat profile** (as MS Teams provides); the agent asks only if missing.
+
+## How the intake agent is built (session 2)
+- `src/config.py` holds `MODE = "mock"` and other settings. `"live"` currently raises a clear
+  "planned for session 5" error.
+- `src/agents/intake_agent.py` has 4 parts: settings + priority matrix · routing (plain Python, all modes)
+  · `MockBrain` (language parts: greeting detection, impact/urgency reading, reply writing; to be swapped
+  for a `ClaudeBrain` with the same methods) · `IntakeAgent` (asks for missing fields, builds the ticket).
+- Routing score: +3 for the exact application name, +1 per keyword. Confident only if the top team has
+  at least 1 point and strictly more than any other team.
+- The ticket is ServiceNow-style: `number` INCxxxxxxx, `state` "New - unassigned", `assignment_group`,
+  `cmdb_ci` (application), `impact`/`urgency` as "1 - High" etc., `priority` P1-P4, `work_notes` explaining
+  every decision, `chat_transcript`.
+- **Honesty rule:** no ping IDs or test-specific answers in agent code (an eval checks this).
+- **Known mock-mode gaps** (from a blind check on 10 unseen messages, 8/10 routed as expected):
+  "reset my password" doesn't match the keyword "password reset", and "Outlook… invoices" ties
+  Microsoft 365 with Application Development. In both cases the agent asks rather than misroutes.
 
 ## Folder map
 | Path | Purpose |
 |---|---|
-| `src/agents/` | The agents: intake, routing, assignment, fallback (from session 2) |
+| `src/agents/` | The agents. `intake_agent.py` is built (session 2); assignment and fallback come next |
+| `src/config.py` | Settings, including `MODE` (mock/live) |
+| `src/run_intake.py` | Plays one test ping as a conversation in the terminal |
 | `mock_teams/` | A fake chat window standing in for MS Teams, for demos |
-| `data/` | Synthetic data: `roster.csv`, `knowledge_base.csv`, `test_pings.csv` (see `data/README.md`) |
-| `evals/` | Automated scoring of the agent against `data/test_pings.csv` |
+| `data/` | Synthetic data: `roster.csv`, `knowledge_base.csv`, `test_pings.csv`, `followups.csv` (see `data/README.md`) |
+| `evals/` | Automated scoring: `test_intake.py` grades the intake agent on all 20 test pings |
 | `docs/adr/` | Architecture Decision Records: short notes on *why* we chose something |
 | `.github/workflows/` | GitHub Actions: automatic checks on every push |
 
 ## Roadmap (5 sessions; sessions 2-5 are a proposal)
 1. **Done:** project memory, folders, synthetic data, placeholder README.
-2. Intake agent (mock mode): greet, ask for missing details, work out priority.
-3. Routing (knowledge base), shift-aware round-robin assignment, fallback timers, mock ticket JSON.
-4. Mock Teams chat demo and evals that score the agent on the 20 test pings.
+2. **Done:** intake agent (mock mode): greet, ask for missing details, route via the knowledge base,
+   priority, draft ticket. Scorecard: team 20/20, priority 20/20, first reply under 60s 20/20.
+3. Assignment agent: shift-aware round-robin (with handover rule), fallback timers (dispatcher at
+   +3 min, team lead at +8 min), ticket moves from "New - unassigned" to assigned.
+4. Mock Teams chat demo; extend the evals to assignment and fallback.
 5. Live-mode switch (Claude API for the language parts, no keys in the repo), GitHub Actions, final README.
 
 ## Handy commands
 - Rebuild the roster: `python3 data/generate_roster.py`
+- List the test pings: `python3 -m src.run_intake`
+- Play one conversation: `python3 -m src.run_intake PING006` (add `--no-profile` to make it ask name/site; `all` plays all 20)
+- Run the scorecard: `python3 -m evals.test_intake`
