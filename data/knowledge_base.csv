@@ -1,0 +1,41 @@
+app_id,application,description,resolver_team,business_criticality,keywords
+APP001,FreshCart Online Store,Customer ordering website hosted in the Azure cloud,Azure,High,freshcart;online store;website;checkout;shopping cart;azure
+APP002,Pantry Analytics,Reporting data lake on Azure used for sales dashboards,Azure,Medium,pantry analytics;data lake;sales dashboard;reporting data;azure
+APP003,Acme Cloud Sign-In,Single sign-on service for cloud apps,Azure,High,single sign-on;sso;cloud login;mfa;authenticator
+APP004,OrderPulse,Order tracking service for distributors running on AWS,AWS,High,orderpulse;order status;order tracking;504;aws
+APP005,RecipeVault,Store of product recipes and specification documents on AWS,AWS,Medium,recipevault;recipe;specification;spec sheet;s3 bucket
+APP006,Distributor API Gateway,Connects partner and distributor systems to Acme,AWS,High,api gateway;distributor api;partner api;integration;edi
+APP007,ForecastIQ,Weekly demand forecasting platform on GCP,GCP,Medium,forecastiq;demand forecast;forecast;demand planning;bigquery
+APP008,Market Pulse BI,Market and competitor insight dashboards on GCP,GCP,Low,market pulse;market data;competitor;insights;gcp
+APP009,Loyalty Rewards Backend,Back end for the customer loyalty points app on GCP,GCP,Medium,loyalty;rewards;points;loyalty app;gcp
+APP010,VaultKeeper Backup,Nightly backup and restore for all servers and shares,Storage & Backup,High,vaultkeeper;backup;restore;snapshot;backup job
+APP011,Shared Drives,Departmental file shares (Z: drive),Storage & Backup,Medium,shared drive;file share;z drive;disk full;quota;finance share
+APP012,Archive Vault,Long-term records archive for compliance,Storage & Backup,Low,archive;retention;old records;records request
+APP013,Plant Floor Kiosks,Windows kiosks on factory floors for shift workers,Windows,Medium,kiosk;plant floor;blue screen;bsod;touchscreen
+APP014,Acme Print Services,Office and label printers and print queues,Windows,Low,printer;print queue;label printer;printing;paper jam;jamming
+APP015,Windows Server Farm,Windows application servers and remote desktop hosts,Windows,High,windows server;rdp;remote desktop;server down;reboot
+APP016,Acme Domain Login,Laptop and desktop sign-in and password resets,Windows,Medium,account locked;password reset;domain login;active directory;laptop login
+APP017,ColdChain Tracker,Freezer and truck temperature monitoring running on Linux servers,Linux,High,coldchain;cold chain;temperature;freezer;sensor;reefer
+APP018,NightRunner Scheduler,Batch job scheduler for overnight processing,Linux,Medium,nightrunner;batch job;cron;scheduled job;job failed
+APP019,LineSpeed MES,Manufacturing execution system for production lines,Linux,High,linespeed;mes;production line;line stopped;plant system
+APP020,HarvestERP Database,Database behind the HarvestERP system,Database,High,erp database;tablespace;database full;slow query;db connection
+APP021,PriceBook DB,Pricing and promotions database,Database,High,pricebook;price;pricing;promo price;deadlock
+APP022,Customer Master Data,Single source of customer records,Database,Medium,customer master;cmd;duplicate customer;customer record;mdm
+APP023,Acme Virtual Desktop,Virtual desktops for office and remote staff (Citrix),Citrix,High,virtual desktop;vdi;citrix;disconnecting;session frozen
+APP024,Finance Published Apps,Finance applications delivered through Citrix,Citrix,High,published app;finance app;storefront;citrix app
+APP025,Acme Remote Gateway,Remote access portal for Citrix sessions,Citrix,Medium,citrix gateway;remote gateway;gateway login;receiver
+APP026,AcmeMail,Email and calendars,Microsoft 365,High,email;e-mail;outlook;mailbox;inbox;calendar;shared mailbox
+APP027,Acme Intranet,Company intranet sites and pages,Microsoft 365,Low,intranet;sharepoint;site page;news page
+APP028,Teams Chat and Meetings,"Chat, calls and online meetings",Microsoft 365,Medium,teams;meeting;teams call;chat;meeting recording
+APP029,OneDrive Sync,Personal cloud file storage and sync,Microsoft 365,Low,onedrive;sync;not syncing;personal files
+APP030,Acme Build Pipeline,Automated build and release pipeline for in-house apps,DevSecOps,Medium,pipeline;build failed;deployment;release;ci/cd
+APP031,SecretSafe,Store for certificates and passwords used by systems,DevSecOps,High,secretsafe;certificate;cert expired;ssl;secret
+APP032,CodeScan,Security scanning of in-house code,DevSecOps,Medium,codescan;vulnerability;security scan;security finding
+APP033,HarvestERP,"Main ERP for purchasing, goods receipts and invoicing",Application Development,High,harvesterp;erp;goods receipt;purchase order;invoice
+APP034,Field Sales App,Mobile app for sales reps to take orders,Application Development,Medium,field sales;sales app;order entry;sales rep
+APP035,Supplier Portal,Website where suppliers manage orders and deliveries,Application Development,Medium,supplier portal;supplier;vendor;asn;portal access
+APP036,QualityCheck,Lab system for quality tests and batch release,Application Development,High,qualitycheck;quality;lab;batch release;test results
+APP037,Acme VPN,Remote access VPN for staff working from home,Network,Medium,vpn;tunnel;error 809;work from home;cannot connect from home
+APP038,Site WAN Links,"Network links between offices, plants and data centres",Network,High,wan;site down;network down;latency;packet loss;isp
+APP039,Office Wi-Fi,Wireless network in offices and plants,Network,Medium,wifi;wi-fi;wireless;access point;dropping
+APP040,Plant Firewalls,Firewalls protecting plant and office networks,Network,High,firewall;port blocked;firewall rule;blocked site

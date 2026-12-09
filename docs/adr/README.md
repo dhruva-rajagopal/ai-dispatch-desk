@@ -1,0 +1,10 @@
+# docs/adr/: Architecture Decision Records
+
+An ADR is a short note that records **one** important decision: what we decided, why, and what it
+costs us. Anyone reading the project later can see *why* it looks the way it does.
+
+Files are numbered in order: `0001-...md`, `0002-...md`, and so on.
+
+| # | Decision |
+|---|---|
+| [0001](0001-mock-mode-first.md) | Build in mock mode first; add live mode (Claude API) behind a setting |

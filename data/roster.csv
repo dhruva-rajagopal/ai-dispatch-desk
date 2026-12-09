@@ -1,0 +1,1597 @@
+date,day,shift,shift_start_ist,shift_end_ist,team,person_id,name,role,email
+2026-12-14,Mon,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-14,Mon,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-14,Mon,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-14,Mon,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-15,Tue,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-15,Tue,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-15,Tue,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-16,Wed,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-16,Wed,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-16,Wed,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-17,Thu,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-17,Thu,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-17,Thu,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-18,Fri,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-18,Fri,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-18,Fri,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-19,Sat,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-19,Sat,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-19,Sat,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-20,Sun,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-20,Sun,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-20,Sun,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-21,Mon,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-21,Mon,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-21,Mon,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-22,Tue,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-22,Tue,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-22,Tue,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-23,Wed,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-23,Wed,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-23,Wed,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-24,Thu,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-24,Thu,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-24,Thu,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-25,Fri,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-25,Fri,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-25,Fri,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-26,Sat,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-26,Sat,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-26,Sat,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Azure,E001,Aarav Acharya,Engineer,aarav.acharya@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Azure,E002,Bianca Banerjee,Engineer,bianca.banerjee@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Azure,E003,Chen Castillo,Engineer,chen.castillo@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,AWS,E010,Julia Jansen,Engineer,julia.jansen@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,AWS,E011,Kenji Kowalski,Engineer,kenji.kowalski@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,AWS,E012,Lerato Lindqvist,Engineer,lerato.lindqvist@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,GCP,E019,Sanjay Sato,Engineer,sanjay.sato@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,GCP,E020,Tamara Tanaka,Engineer,tamara.tanaka@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,GCP,E021,Umar Usman,Engineer,umar.usman@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Storage & Backup,E028,Bettina Kaur,Engineer,bettina.kaur@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Storage & Backup,E029,Carlos Novak,Engineer,carlos.novak@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Storage & Backup,E030,Deepa Reddy,Engineer,deepa.reddy@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Windows,E037,Kavya Gupta,Engineer,kavya.gupta@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Windows,E038,Aarav Hoffmann,Engineer,aarav.hoffmann@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Windows,E039,Bianca Ibrahim,Engineer,bianca.ibrahim@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Linux,E046,Ishaan Pillai,Engineer,ishaan.pillai@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Linux,E047,Julia Quispe,Engineer,julia.quispe@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Linux,E048,Kenji Rossi,Engineer,kenji.rossi@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Database,E055,Rania Yilmaz,Engineer,rania.yilmaz@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Database,E056,Sanjay Zhou,Engineer,sanjay.zhou@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Database,E057,Tamara Menon,Engineer,tamara.menon@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Citrix,E064,Arjun Dlamini,Engineer,arjun.dlamini@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Citrix,E065,Bettina Eriksen,Engineer,bettina.eriksen@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Citrix,E066,Carlos Fernandes,Engineer,carlos.fernandes@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Microsoft 365,E073,Joel Moreau,Engineer,joel.moreau@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Microsoft 365,E074,Kavya Nakamura,Engineer,kavya.nakamura@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Microsoft 365,E075,Aarav Okafor,Engineer,aarav.okafor@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,DevSecOps,E082,Hana Varga,Engineer,hana.varga@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,DevSecOps,E083,Ishaan Wagner,Engineer,ishaan.wagner@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,DevSecOps,E084,Julia Xu,Engineer,julia.xu@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Application Development,E091,Quentin Acharya,Engineer,quentin.acharya@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Application Development,E092,Rania Banerjee,Engineer,rania.banerjee@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Application Development,E093,Sanjay Castillo,Engineer,sanjay.castillo@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Network,E100,Zara Jansen,Engineer,zara.jansen@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Network,E101,Arjun Kowalski,Engineer,arjun.kowalski@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,Network,E102,Bettina Lindqvist,Engineer,bettina.lindqvist@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,All teams,E109,Ines Sato,Shift Team Lead,ines.sato@acmeglobalfoods.example
+2026-12-27,Sun,Morning,06:00,14:00,All teams,E112,Aarav Varga,Dispatcher,aarav.varga@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Azure,E004,Divya Dlamini,Engineer,divya.dlamini@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Azure,E005,Emeka Eriksen,Engineer,emeka.eriksen@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Azure,E006,Fatima Fernandes,Engineer,fatima.fernandes@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,AWS,E013,Mateo Moreau,Engineer,mateo.moreau@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,AWS,E014,Nadia Nakamura,Engineer,nadia.nakamura@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,AWS,E015,Oluwaseun Okafor,Engineer,oluwaseun.okafor@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,GCP,E022,Valentina Varga,Engineer,valentina.varga@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,GCP,E023,Wei Wagner,Engineer,wei.wagner@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,GCP,E024,Ximena Xu,Engineer,ximena.xu@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Storage & Backup,E031,Elif Acharya,Engineer,elif.acharya@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Storage & Backup,E032,Farhan Banerjee,Engineer,farhan.banerjee@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Storage & Backup,E033,Grace Castillo,Engineer,grace.castillo@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Windows,E040,Chen Jansen,Engineer,chen.jansen@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Windows,E041,Divya Kowalski,Engineer,divya.kowalski@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Windows,E042,Emeka Lindqvist,Engineer,emeka.lindqvist@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Linux,E049,Lerato Sato,Engineer,lerato.sato@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Linux,E050,Mateo Tanaka,Engineer,mateo.tanaka@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Linux,E051,Nadia Usman,Engineer,nadia.usman@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Database,E058,Umar Kaur,Engineer,umar.kaur@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Database,E059,Valentina Novak,Engineer,valentina.novak@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Database,E060,Wei Reddy,Engineer,wei.reddy@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Citrix,E067,Deepa Gupta,Engineer,deepa.gupta@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Citrix,E068,Elif Hoffmann,Engineer,elif.hoffmann@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Citrix,E069,Farhan Ibrahim,Engineer,farhan.ibrahim@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Microsoft 365,E076,Bianca Pillai,Engineer,bianca.pillai@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Microsoft 365,E077,Chen Quispe,Engineer,chen.quispe@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Microsoft 365,E078,Divya Rossi,Engineer,divya.rossi@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,DevSecOps,E085,Kenji Yilmaz,Engineer,kenji.yilmaz@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,DevSecOps,E086,Lerato Zhou,Engineer,lerato.zhou@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,DevSecOps,E087,Mateo Menon,Engineer,mateo.menon@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Application Development,E094,Tamara Dlamini,Engineer,tamara.dlamini@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Application Development,E095,Umar Eriksen,Engineer,umar.eriksen@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Application Development,E096,Valentina Fernandes,Engineer,valentina.fernandes@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Network,E103,Carlos Moreau,Engineer,carlos.moreau@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Network,E104,Deepa Nakamura,Engineer,deepa.nakamura@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,Network,E105,Elif Okafor,Engineer,elif.okafor@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,All teams,E110,Joel Tanaka,Shift Team Lead,joel.tanaka@acmeglobalfoods.example
+2026-12-27,Sun,Afternoon,14:00,22:00,All teams,E113,Bianca Wagner,Dispatcher,bianca.wagner@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Azure,E007,Gustavo Gupta,Engineer,gustavo.gupta@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Azure,E008,Hana Hoffmann,Engineer,hana.hoffmann@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Azure,E009,Ishaan Ibrahim,Engineer,ishaan.ibrahim@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,AWS,E016,Pooja Pillai,Engineer,pooja.pillai@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,AWS,E017,Quentin Quispe,Engineer,quentin.quispe@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,AWS,E018,Rania Rossi,Engineer,rania.rossi@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,GCP,E025,Yusuf Yilmaz,Engineer,yusuf.yilmaz@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,GCP,E026,Zara Zhou,Engineer,zara.zhou@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,GCP,E027,Arjun Menon,Engineer,arjun.menon@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Storage & Backup,E034,Hiroshi Dlamini,Engineer,hiroshi.dlamini@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Storage & Backup,E035,Ines Eriksen,Engineer,ines.eriksen@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Storage & Backup,E036,Joel Fernandes,Engineer,joel.fernandes@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Windows,E043,Fatima Moreau,Engineer,fatima.moreau@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Windows,E044,Gustavo Nakamura,Engineer,gustavo.nakamura@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Windows,E045,Hana Okafor,Engineer,hana.okafor@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Linux,E052,Oluwaseun Varga,Engineer,oluwaseun.varga@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Linux,E053,Pooja Wagner,Engineer,pooja.wagner@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Linux,E054,Quentin Xu,Engineer,quentin.xu@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Database,E061,Ximena Acharya,Engineer,ximena.acharya@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Database,E062,Yusuf Banerjee,Engineer,yusuf.banerjee@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Database,E063,Zara Castillo,Engineer,zara.castillo@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Citrix,E070,Grace Jansen,Engineer,grace.jansen@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Citrix,E071,Hiroshi Kowalski,Engineer,hiroshi.kowalski@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Citrix,E072,Ines Lindqvist,Engineer,ines.lindqvist@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Microsoft 365,E079,Emeka Sato,Engineer,emeka.sato@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Microsoft 365,E080,Fatima Tanaka,Engineer,fatima.tanaka@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Microsoft 365,E081,Gustavo Usman,Engineer,gustavo.usman@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,DevSecOps,E088,Nadia Kaur,Engineer,nadia.kaur@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,DevSecOps,E089,Oluwaseun Novak,Engineer,oluwaseun.novak@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,DevSecOps,E090,Pooja Reddy,Engineer,pooja.reddy@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Application Development,E097,Wei Gupta,Engineer,wei.gupta@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Application Development,E098,Ximena Hoffmann,Engineer,ximena.hoffmann@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Application Development,E099,Yusuf Ibrahim,Engineer,yusuf.ibrahim@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Network,E106,Farhan Pillai,Engineer,farhan.pillai@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Network,E107,Grace Quispe,Engineer,grace.quispe@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,Network,E108,Hiroshi Rossi,Engineer,hiroshi.rossi@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,All teams,E111,Kavya Usman,Shift Team Lead,kavya.usman@acmeglobalfoods.example
+2026-12-27,Sun,Night,22:00,06:00,All teams,E114,Chen Xu,Dispatcher,chen.xu@acmeglobalfoods.example
