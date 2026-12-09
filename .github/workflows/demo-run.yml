@@ -1,0 +1,56 @@
+# Daily demo run: replays the 20 synthetic pings through the whole desk.
+#
+# Runs every day at 03:00 UTC (08:30 IST), and whenever someone clicks "Run workflow" on the
+# Actions tab. The data is fixed and the logic has no randomness, so every run gives the same
+# numbers: its job is to prove, every day, that the project still runs from scratch.
+# Note: GitHub pauses scheduled runs after 60 days with no commits; the button always works.
+
+name: Daily demo run - 20 synthetic pings
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  demo-run:
+    name: Simulate 20 synthetic pings
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Simulate the fortnight (20 synthetic pings)
+        run: python -m src.simulate_day
+
+      - name: Publish the report on the run page
+        if: always()
+        run: |
+          if [ -f reports/run_summary.md ]; then
+            echo "> Daily demo run (trigger: ${{ github.event_name }})" >> "$GITHUB_STEP_SUMMARY"
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            cat reports/run_summary.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload the report and demo page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-demo-run
+          path: |
+            reports/
+            docs/demo/
+          if-no-files-found: warn
+          retention-days: 14

@@ -61,4 +61,18 @@ It runs all 20 pings through the whole desk (in time order, sharing one roster),
 only: handover tickets sent to the outgoing shift, a 4-minute timer, and no rotation. Each break made
 at least one test fail.
 
-*Coming in session 4:* the evals run automatically on GitHub.
+## test_demo_page.py: checks the demo page
+```
+python3 -m evals.test_demo_page
+```
+Builds the demo page in memory and checks it has the synthetic-data label, the KPI strip and all 20
+conversations (each with chat, agent-to-agent messages and an assignment on the timeline). It also checks
+that PING009 shows both alerts (02:18, 02:23), that the page **loads nothing from the internet**, and that
+no message can break out of the page's data block.
+
+## Run everything
+```
+python3 -m unittest discover -s evals -t . -p "test_*.py"
+```
+This is exactly what GitHub runs on every push (`.github/workflows/ci.yml`). If any test fails, the CI
+run fails and the README badge turns red.

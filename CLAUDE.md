@@ -121,21 +121,41 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
   not *across* shifts. The owner hasn't decided yet whether to carry rotation across days.
 - Engineers are assumed available for their whole shift (the roster has no breaks or leave).
 
+## CI and the demo page (session 4)
+- `.github/workflows/ci.yml` (every push and PR, GitHub-hosted ubuntu, Python 3.12, read-only permissions):
+  runs all evals with `set -o pipefail` (**fails the run if any test fails**), then (`if: always()`)
+  runs `src.simulate_day`, appends `reports/run_summary.md` + the raw eval output (in a `<details>` block,
+  which has the assignment scorecard) to `$GITHUB_STEP_SUMMARY`, warns if `reports/` or `docs/demo/`
+  differ from the committed copy, and uploads both as the artifact `dispatch-desk-reports`.
+- `.github/workflows/demo-run.yml` "Daily demo run - 20 synthetic pings": cron `0 3 * * *` (08:30 IST) +
+  `workflow_dispatch`; same simulation and summary; artifact `daily-demo-run`. Deterministic output.
+- `src/demo_page.py` builds `docs/demo/index.html` (called by `simulate_day.py`): one self-contained page
+  (inline CSS/JS, data as JSON in `<script type="application/json">`, `</` escaped, all text inserted via
+  `textContent`). Teams-*like* look but no real product name or logo. Deep links: `#PING009`.
+- `docs/index.html` redirects to `demo/`; `docs/.nojekyll` makes Pages serve files as-is.
+- GitHub Pages: deploy from branch `main`, folder `/docs`. URL: https://dhruva-rajagopal.github.io/ai-dispatch-desk/demo/
+- **After any code change:** run `python3 -m src.simulate_day` and commit `reports/` and `docs/demo/`, or the
+  public page goes stale (CI warns but does not fail).
+- Tested locally with Apple's Python 3.9 as well as 3.15. Apple's Python caches bytecode in
+  `~/Library/Caches/com.apple.python` (not `__pycache__`); stale cache entries can mislead local experiments.
+
 ## Folder map
 | Path | Purpose |
 |---|---|
 | `src/agents/` | The agents: `intake_agent.py`, `roster_agent.py`, `fallback_agent.py`, plus `messages.py` (shared message format) |
 | `src/desk.py` | Runs one ping end to end on a simulated clock and builds the timeline |
 | `src/run_desk.py` | Prints one ping's timeline in the terminal |
-| `src/simulate_day.py` | Runs all 20 pings and writes `reports/run_summary.md` |
+| `src/simulate_day.py` | Runs all 20 pings and writes `reports/run_summary.md` and `docs/demo/index.html` |
+| `src/demo_page.py` | Builds the Teams-style demo page |
+| `docs/demo/index.html` | Generated demo page, published by GitHub Pages; don't edit by hand |
 | `reports/` | Generated reports (`run_summary.md`); don't edit by hand |
 | `src/config.py` | Settings, including `MODE` (mock/live) |
 | `src/run_intake.py` | Plays one test ping as a conversation in the terminal |
 | `mock_teams/` | A fake chat window standing in for MS Teams, for demos |
 | `data/` | Synthetic data: `roster.csv`, `knowledge_base.csv`, `test_pings.csv`, `followups.csv` (see `data/README.md`) |
-| `evals/` | Automated scoring: `test_intake.py` (intake, dev + holdout), `test_assignment.py` (roster, hand-off, fallback ladder) |
+| `evals/` | Automated scoring: `test_intake.py` (intake, dev + holdout), `test_assignment.py` (roster, hand-off, fallback ladder), `test_demo_page.py` (demo page) |
 | `docs/adr/` | Architecture Decision Records: short notes on *why* we chose something |
-| `.github/workflows/` | GitHub Actions: automatic checks on every push |
+| `.github/workflows/` | GitHub Actions: `ci.yml` (every push/PR) and `demo-run.yml` (daily + manual) |
 
 ## Roadmap (5 sessions; sessions 2-5 are a proposal)
 1. **Done:** project memory, folders, synthetic data, placeholder README.
@@ -146,8 +166,10 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
    Fallback Agent (dispatcher +3 min, team lead +8 min), end-to-end timeline, fortnight simulation report.
    Assignment scorecard: 20/20 right on-shift engineer, handover 2/2, ladder 20/20, PING009 02:18/02:23,
    round-robin fair, boundaries 8/8.
-4. Show the results on GitHub (run summary, scorecards); mock Teams chat demo.
-5. Live-mode switch (Claude API for the language parts, no keys in the repo), GitHub Actions, final README.
+4. **Done:** GitHub Actions CI (all evals gate the run; report on the job summary; artifact), daily +
+   manual demo run, Teams-style demo page (`docs/demo/index.html`) for GitHub Pages, CI badge.
+   20 tests on Python 3.9 and 3.15.
+5. Live-mode switch (Claude API for the language parts, no keys in the repo), final README.
 
 ## Handy commands
 - Rebuild the roster: `python3 data/generate_roster.py`
@@ -157,4 +179,5 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
 - Run the assignment scorecard: `python3 -m evals.test_assignment`
 - Run every test: `python3 -m unittest discover -s evals -t . -p "test_*.py"`
 - One ping end to end (timeline): `python3 -m src.run_desk PING009` (`all` runs all 20)
-- Simulate the fortnight and write the report: `python3 -m src.simulate_day`
+- Simulate the fortnight and write the report + demo page: `python3 -m src.simulate_day`
+- Open the demo page locally: `open docs/demo/index.html` (macOS)

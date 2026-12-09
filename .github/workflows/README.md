@@ -1,7 +1,12 @@
 # .github/workflows/
 
-*Placeholder. Arrives in session 5.*
+GitHub reads the `.yml` files in this folder and runs them automatically on its own machines
+("GitHub-hosted runners"). They use only Python's standard library: no secrets, no API keys.
 
-GitHub reads instruction files (ending in `.yml`) from this folder and runs them automatically every
-time changes are pushed. We'll add one that runs the evals, so the project shows a green tick (or a
-red cross) on GitHub without anyone running anything by hand.
+| Workflow | File | When it runs | What it does |
+|---|---|---|---|
+| **CI** | `ci.yml` | Every push and pull request | Runs all evals (**the run fails if any test fails**), runs the simulated fortnight, posts the KPI table and scorecards on the run's Summary page, warns if the committed report or demo page is out of date, and uploads `reports/` + the demo page as a downloadable artifact. Drives the badge on the README. |
+| **Daily demo run - 20 synthetic pings** | `demo-run.yml` | Every day at 03:00 UTC (08:30 IST), plus a **Run workflow** button on the Actions tab | Runs the same simulation and posts the report. The data is fixed, so the numbers stay the same; the point is daily proof that the project still runs from scratch. GitHub pauses scheduled runs after 60 days without commits; the button always works. |
+
+Where to look on GitHub: **Actions** tab → click a run → **Summary** (the report is at the bottom,
+the artifact zip under *Artifacts*).

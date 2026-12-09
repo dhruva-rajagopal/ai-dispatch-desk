@@ -1,0 +1,85 @@
+# CI: runs automatically on every push and every pull request.
+#
+# What it does, in plain English:
+#   1. Gets a fresh GitHub-hosted Linux machine and sets up Python (standard library only: nothing to install).
+#   2. Runs ALL evals. If any test fails, this whole run is marked FAILED (red X, red badge).
+#   3. Runs the simulated fortnight (20 synthetic pings), which writes reports/run_summary.md
+#      and the demo page docs/demo/index.html.
+#   4. Shows the report (KPIs + scorecards) on the run's Summary page, plus the raw test output.
+#   5. Warns (without failing) if the committed report/demo page is out of date.
+#   6. Uploads reports/ and the demo page as a downloadable artifact.
+# Steps 3-6 run even if the tests fail, so you can see what broke. No secrets or API keys are used.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read   # read-only: this workflow never changes the repository
+
+jobs:
+  evals-and-simulation:
+    name: Evals + simulated fortnight
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUNBUFFERED: "1"   # print output in the right order
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run all evals (the run fails if any test fails)
+        run: |
+          set -o pipefail
+          python -m unittest discover -s evals -t . -p "test_*.py" -v 2>&1 | tee eval_output.txt
+
+      - name: Simulate the fortnight (20 synthetic pings)
+        if: always()
+        run: python -m src.simulate_day
+
+      - name: Publish the report on the run page
+        if: always()
+        run: |
+          if [ -f reports/run_summary.md ]; then
+            cat reports/run_summary.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f eval_output.txt ]; then
+            {
+              echo ""
+              echo "<details><summary><b>Eval output</b> (includes the assignment scorecard)</summary>"
+              echo ""
+              echo '```text'
+              cat eval_output.txt
+              echo '```'
+              echo "</details>"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Check the committed report and demo page are up to date
+        if: always()
+        run: |
+          if [ -z "$(git status --porcelain -- reports docs/demo)" ]; then
+            echo "Committed report and demo page match the code."
+          else
+            echo "::warning title=Report or demo page out of date::Run 'python3 -m src.simulate_day' on your computer and commit reports/ and docs/demo/ so the public demo page matches the code."
+            git status --short -- reports docs/demo
+          fi
+
+      - name: Upload the report and demo page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dispatch-desk-reports
+          path: |
+            reports/
+            docs/demo/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,5 +1,7 @@
 """
-simulate_day.py: run all 20 test pings through the whole desk and write reports/run_summary.md.
+simulate_day.py: run all 20 test pings through the whole desk, then write
+    reports/run_summary.md   (KPI table + scorecards, shown on GitHub)
+    docs/demo/index.html     (the Teams-style demo page, built by src/demo_page.py)
 
 Run from the project folder:
     python3 -m src.simulate_day
@@ -19,11 +21,13 @@ from pathlib import Path
 from evals.test_intake import grade, grade_holdout, load_holdout
 from src import config
 from src.agents.roster_agent import RosterAgent
+from src.demo_page import build_demo_page
 from src.desk import run_ping
 from src.run_intake import load_followups, load_pings
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 REPORT_FILE = PROJECT_ROOT / "reports" / "run_summary.md"
+DEMO_FILE = PROJECT_ROOT / "docs" / "demo" / "index.html"
 BUSINESS_KPI_MINUTES = 5
 
 
@@ -49,7 +53,8 @@ def run_all():
     return [run_ping(p, followups, roster) for p in ordered]
 
 
-def build_report(runs):
+def compute_kpis(runs):
+    """Work out every number the report and the demo page show. Returns a dict."""
     n = len(runs)
     tickets = [r["ticket"] for r in runs if r["ticket"]]
     first_replies = [r["first_reply_seconds"] for r in runs]
@@ -75,6 +80,22 @@ def build_report(runs):
     dev = [grade(r["ping"], r) for r in runs]
     holdout_pings = load_holdout()
     holdout = {pid: grade_holdout(p) for pid, p in holdout_pings.items()}
+
+    return {
+        "n": n, "first_replies": first_replies, "auto_assigned": auto_assigned,
+        "to_dispatcher": to_dispatcher, "to_lead": to_lead, "human_review": human_review,
+        "known_team": known_team, "misroutes": misroutes, "ack_times": ack_times,
+        "within_kpi": within_kpi, "dev": dev, "holdout_pings": holdout_pings, "holdout": holdout,
+    }
+
+
+def build_report(runs, kpis):
+    """The Markdown report (reports/run_summary.md)."""
+    k = kpis
+    n, first_replies, auto_assigned = k["n"], k["first_replies"], k["auto_assigned"]
+    to_dispatcher, to_lead, human_review = k["to_dispatcher"], k["to_lead"], k["human_review"]
+    known_team, misroutes, ack_times, within_kpi = k["known_team"], k["misroutes"], k["ack_times"], k["within_kpi"]
+    dev, holdout_pings, holdout = k["dev"], k["holdout_pings"], k["holdout"]
 
     lines = []
     add = lines.append
@@ -163,11 +184,19 @@ def build_report(runs):
 
 def main():
     runs = run_all()
-    report = build_report(runs)
+    kpis = compute_kpis(runs)
+
+    report = build_report(runs, kpis)
     REPORT_FILE.parent.mkdir(exist_ok=True)
     REPORT_FILE.write_text(report + "\n", encoding="utf-8")
+
+    page = build_demo_page(runs, kpis)
+    DEMO_FILE.parent.mkdir(parents=True, exist_ok=True)
+    DEMO_FILE.write_text(page, encoding="utf-8")
+
     print(report)
     print(f"\nReport written to {REPORT_FILE.relative_to(PROJECT_ROOT)}")
+    print(f"Demo page written to {DEMO_FILE.relative_to(PROJECT_ROOT)} (open it in a browser)")
 
 
 if __name__ == "__main__":
