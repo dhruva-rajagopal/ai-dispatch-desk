@@ -44,16 +44,16 @@ not production measurements.*
 ## Architecture
 
 ```mermaid
-flowchart LR
-    U["💬 User in chat"] --> IA["🤖 Intake Agent<br/>replies in seconds · asks for missing details<br/>picks the team · sets P1–P4"]
-    KB[("📚 Knowledge base<br/>40 applications → 12 resolver teams")] -.-> IA
-    IA -- "please assign this ticket" --> RA["🗓️ Roster Agent<br/>who is on shift right now?<br/>takes turns within the shift"]
-    RS[("🗓️ Shift roster<br/>3 shifts · 12 teams")] -.-> RA
-    RA -- "assigned: please acknowledge" --> E["👩‍💻 On-shift engineer"]
-    E -- "acknowledges" --> T["🎫 Ticket: In progress"]
-    RA -.-> FA["⏱️ Fallback Agent<br/>watches the clock"]
-    FA -- "no acknowledgement in 3 min" --> D["🧑‍💼 Shift dispatcher<br/>please take it from here"]
-    FA -- "still none after 5 more min" --> L["🚨 Shift team lead"]
+flowchart TD
+    U["User in chat"] --> IA["Intake Agent<br/>greets · asks · routes · sets priority"]
+    KB[("Knowledge base<br/>40 apps → 12 teams")] -.-> IA
+    IA -- "please assign this ticket" --> RA["Roster Agent<br/>who is on shift · takes turns"]
+    RS[("Shift roster<br/>3 shifts · 12 teams")] -.-> RA
+    RA -- "assigned: please acknowledge" --> E["On-shift engineer"]
+    E -- "acknowledges" --> T["Ticket: In progress"]
+    RA -.-> FA["Fallback Agent<br/>watches the clock"]
+    FA -- "no acknowledgement in 3 min" --> D["Shift dispatcher<br/>please take it from here"]
+    FA -- "still none after 5 more min" --> L["Shift team lead"]
 ```
 
 The three agents talk to each other with explicit messages, so every hand-off is visible in the demo
