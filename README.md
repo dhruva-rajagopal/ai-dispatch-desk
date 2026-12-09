@@ -95,13 +95,37 @@ and recorded on the ticket.
 | GitHub Actions and GitHub Pages | **$0**: free for public repositories on GitHub-hosted runners |
 | Live mode (Claude API for the language parts) | **To be measured** once live mode is built |
 
-## What I would add at production scale
+## Roadmap (planned - not built yet)
 
-- **Claude for language understanding**: replace the keyword rules with Claude for reading messages and writing replies. The design already keeps this separate, so routing, rosters and escalation stay deterministic.
+Nothing in this section exists yet. Each enhancement moves through three phases, so the agent earns
+trust step by step before it is allowed to change anything:
+
+- **Phase 1 - Guide:** the agent answers with SOP steps, no system access.
+- **Phase 2 - Read:** read-only API access to diagnose.
+- **Phase 3 - Act:** the agent makes changes, always behind human approval and with an audit log.
+
+**Platform foundations**
+
+- **Claude for language understanding** (live mode): Claude reads messages and writes replies in place of the keyword rules, while routing, rosters and escalation stay deterministic.
 - **A real Microsoft Teams bot** in place of the demo page.
 - **ServiceNow API integration** to create and update real incidents.
 - **A live shift roster** from Teams Shifts or a SharePoint list, instead of a file.
 - **Monitoring and a weekly KPI review**: dashboards for first-reply time, escalations and misroutes, reviewed weekly with the desk leads, plus fresh unseen test requests added every week.
+
+| # | Enhancement | What the agent would do | Phase | Needs API / integration | Human control |
+|---|---|---|---|---|---|
+| 1 | Password reset and account unlock | Verify identity, unlock or reset, confirm | 1 → 3 | Yes: Microsoft Entra ID (Graph API) | MFA identity check, audit log |
+| 2 | Access requests (group, shared mailbox, app role) | Collect details, get manager approval, grant access | 1 → 3 | Yes: Graph API, ServiceNow catalog | Manager approval before any change |
+| 3 | Joiner / mover / leaver | Create, change or remove access from an HR trigger | 3 | Yes: Workday, Graph API, ServiceNow | HR record is the source of truth |
+| 4 | VM provisioning from approved templates | Check budget and policy, create the VM, tag the cost owner | 2 → 3 | Yes: Terraform / Azure, AWS, GCP APIs | Approval and cost check first |
+| 5 | Repository creation with standard guardrails | Apply the template, branch protection, security scans on | 3 | Yes: Azure DevOps or GitHub API | Owner approval, standard template only |
+| 6 | Pipeline failure first look (DevSecOps) | Read the failed log, match known causes, suggest a fix | 2 | Yes, read-only: Azure DevOps or GitHub API | Suggests only; an engineer applies the fix |
+| 7 | Disk space and storage quota alerts | Run the cleanup SOP, or raise an extension change | 2 → 3 | Yes: monitoring and cloud APIs | Change record for extensions |
+| 8 | Backup failure re-runs and restore requests | Re-run failed jobs, carry out restores | 2 → 3 | Yes: backup tool API | Every restore needs approval |
+| 9 | Major-incident detection | Merge many similar pings into one P1, alert the major-incident manager | 1 | No: uses desk data | Major-incident manager confirms |
+| 10 | Automatic shift handover notes | Summarise open tickets, escalations and risks for the incoming shift | 1 | No: uses desk data | Outgoing team lead reviews |
+
+*Certificate expiry is handled by a separate project: cert-lifecycle-agent (coming next).*
 
 ## Run it yourself
 

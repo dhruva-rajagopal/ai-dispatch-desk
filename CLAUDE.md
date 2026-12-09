@@ -171,7 +171,7 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
    20 tests on Python 3.9 and 3.15.
 5. **Done:** final reviewer README (for hiring managers and interviewers, not developers): context line,
    live demo + screenshot, business problem, results table, Mermaid architecture, how it works, guardrails,
-   evaluation (dev vs holdout), cost, production roadmap, run commands, repo map, author.
+   evaluation (dev vs holdout), cost, roadmap (planned - not built), run commands, repo map, author.
 6. *Later:* live mode with the Claude API for the language parts only (a `ClaudeBrain` with the same methods
    as `MockBrain`; no keys in the repo; measure cost per conversation and re-run the dev + holdout evals).
 
@@ -185,6 +185,33 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
 - Live-mode cost stays "to be measured" until it has really been measured; never invent numbers.
 - Screenshot: `docs/images/demo.png` (owner-supplied; it has a stray browser-extension button at the top right,
   so a clean replacement was offered but not yet accepted).
+
+## Product roadmap (planned - NOT built)
+Shown in the README section "Roadmap (planned - not built yet)". **Nothing here exists.** Never describe any
+of it as built, and never report results for it, until it has really been built and tested.
+
+**Phases** (every enhancement moves through them, earning trust before access):
+1. **Guide:** the agent answers with SOP steps, no system access.
+2. **Read:** read-only API access to diagnose.
+3. **Act:** the agent makes changes, always behind human approval and with an audit log.
+
+**Platform foundations:** Claude for language understanding (live mode, session 6) · a real Microsoft Teams bot ·
+ServiceNow API integration · a live shift roster from Teams Shifts or SharePoint · monitoring and a weekly KPI review.
+
+| # | Enhancement | Phase | Integration | Human control |
+|---|---|---|---|---|
+| 1 | Password reset and account unlock | 1 → 3 | Microsoft Entra ID (Graph API) | MFA identity check, audit log |
+| 2 | Access requests (group, shared mailbox, app role) | 1 → 3 | Graph API, ServiceNow catalog | Manager approval before any change |
+| 3 | Joiner / mover / leaver | 3 | Workday, Graph API, ServiceNow | HR record is the source of truth |
+| 4 | VM provisioning from approved templates | 2 → 3 | Terraform / Azure, AWS, GCP APIs | Approval and cost check first |
+| 5 | Repository creation with standard guardrails | 3 | Azure DevOps or GitHub API | Owner approval, standard template only |
+| 6 | Pipeline failure first look (DevSecOps) | 2 | Read-only Azure DevOps or GitHub API | Suggests only; an engineer applies the fix |
+| 7 | Disk space and storage quota alerts | 2 → 3 | Monitoring and cloud APIs | Change record for extensions |
+| 8 | Backup failure re-runs and restore requests | 2 → 3 | Backup tool API | Every restore needs approval |
+| 9 | Major-incident detection (merge similar pings into one P1) | 1 | None (desk data) | Major-incident manager confirms |
+| 10 | Automatic shift handover notes | 1 | None (desk data) | Outgoing team lead reviews |
+
+**Certificate expiry** is a separate project, **cert-lifecycle-agent** (the owner's next project), not part of this repo.
 
 ## Handy commands
 - Rebuild the roster: `python3 data/generate_roster.py`
