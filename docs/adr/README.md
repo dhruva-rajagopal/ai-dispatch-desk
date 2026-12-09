@@ -9,3 +9,4 @@ Files are numbered in order: `0001-...md`, `0002-...md`, and so on.
 |---|---|
 | [0001](0001-mock-mode-first.md) | Build in mock mode first; add live mode (Claude API) behind a setting |
 | [0002](0002-ask-dont-guess.md) | When unsure, the agent asks instead of guessing |
+| [0003](0003-human-fallback-ladder.md) | Human fallback ladder: dispatcher after 3 minutes, team lead after 5 more |

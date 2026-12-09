@@ -1,0 +1,11 @@
+ping_id,message,expected_team,expected_priority,notes
+HOLD001,The warehouse scanner app keeps freezing,NEEDS_INTAKE,NEEDS_INTAKE,No scanner app in the knowledge base: the agent should ask which system. Impact and urgency not given.
+HOLD002,"Outlook keeps crashing for the whole finance team, about 15 of us, we can't send invoices to customers",Microsoft 365,P2,Outlook is email (Microsoft 365). 15 users = Medium impact; can't send = High urgency.
+HOLD003,The shared drive is full and I can't save my spreadsheet,Storage & Backup,NEEDS_INTAKE,Shared drive = Storage & Backup. Number of people affected not stated.
+HOLD004,"VPN is down for everyone working from home in Leeds, roughly 120 people",Network,P1,120 users = High impact; down = High urgency.
+HOLD005,"Quick one, no rush: can you reset my password?",Windows,NEEDS_INTAKE,Password reset = Windows (domain login). Low urgency but impact not stated.
+HOLD006,"ColdChain alerts not firing at the Rotterdam warehouse, freezers could be warming up and nobody would know",Linux,NEEDS_INTAKE,ColdChain Tracker = Linux. Impact and urgency not stated directly.
+HOLD007,"The printers on the 3rd floor are all offline, about 30 people can't print, we're using the 2nd floor printers for now",Windows,P3,30 users = Medium impact; using other printers for now = workaround = Medium urgency.
+HOLD008,"Deployment pipeline failed again, release is blocked and the release window closes at 18:00 today",DevSecOps,NEEDS_INTAKE,Pipeline = DevSecOps. Number of people affected not stated.
+HOLD009,"Users at the Chicago plant say LineSpeed is down, production line stopped",Linux,NEEDS_INTAKE,LineSpeed MES = Linux. Number of users not stated (no 'whole' or 'all').
+HOLD010,Is the Citrix outage fixed yet?,Citrix,NEEDS_INTAKE,Citrix. Number of people affected not stated.

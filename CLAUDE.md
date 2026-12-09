@@ -90,33 +90,71 @@ Implemented in `src/agents/intake_agent.py` (`PRIORITY_MATRIX`, `COUNT_PATTERNS`
   `cmdb_ci` (application), `impact`/`urgency` as "1 - High" etc., `priority` P1-P4, `work_notes` explaining
   every decision, `chat_transcript`.
 - **Honesty rule:** no ping IDs or test-specific answers in agent code (an eval checks this).
-- **Known mock-mode gaps** (from a blind check on 10 unseen messages, 8/10 routed as expected):
-  "reset my password" doesn't match the keyword "password reset", and "Outlook… invoices" ties
-  Microsoft 365 with Application Development. In both cases the agent asks rather than misroutes.
+- **Holdout set:** `evals/holdout_pings.csv` holds 10 pings the rules were not written against (expected
+  answers fixed before the first run). Graded on the first reply only; reported as a second scorecard
+  line, not enforced. **Never tune rules just to fix a holdout miss**; fix the general weakness or add
+  new unseen pings instead.
+- **Known mock-mode gaps** (holdout, session 2: team 8/10, priority 10/10): HOLD005 "reset my password"
+  doesn't match the keyword "password reset", and HOLD002 "Outlook… invoices" ties Microsoft 365 with
+  Application Development. In both cases the agent asks rather than misroutes.
+
+## How assignment and the fallback ladder are built (session 3)
+- **Three agents talk with messages** (`src/agents/messages.py`: time, from, to, kind, text, data):
+  Intake Agent → Roster Agent "please assign"; Roster Agent → Intake Agent "assigned to X, because…";
+  Roster Agent → engineer "please acknowledge"; Fallback Agent → dispatcher / team lead alerts.
+  `src/desk.py` wires them together for one ping and keeps every message on a **timeline**.
+- **Roster Agent** (`roster_agent.py`): a ticket belongs to the shift whose start passed most recently
+  (= the incoming shift during handover; the outgoing shift is reported as backup until +30 min).
+  Night shifts are dated by their start day. Outside the roster dates it replies `no_roster`.
+  Teams with no engineers on the roster (e.g. the human-review group) go to the shift dispatcher.
+- **Round-robin:** a counter per (shift date, shift, team). Within one shift, counts never differ by more
+  than 1. Each shift starts fresh at the first engineer on the list.
+- **Fallback Agent** (`fallback_agent.py`, ADR 0003): the clock starts at **assignment**. Ack within 3 min
+  → "In progress". Otherwise dispatcher at +3, team lead at +8. Recorded in `escalations` and `work_notes`.
+- **Ticket states:** New - unassigned → Assigned - awaiting acknowledgement → In progress /
+  Escalated - dispatcher alerted → Escalated - team lead alerted.
+- **Simulated clock** (`src/config.py`): user replies take 30 s, engineers who acknowledge do so in 90 s.
+  `engineer_acknowledges = no` means nobody acknowledges at all (not even the dispatcher).
+- **Known limitation, raised with the owner (session 3):** because every shift restarts its rotation,
+  the first engineer on each shift gets every "first ticket". In the simulated fortnight, Quentin Acharya
+  and Zara Jansen got 3 tickets each and their teammates none. Fair *within* a shift (as specified),
+  not *across* shifts. The owner hasn't decided yet whether to carry rotation across days.
+- Engineers are assumed available for their whole shift (the roster has no breaks or leave).
 
 ## Folder map
 | Path | Purpose |
 |---|---|
-| `src/agents/` | The agents. `intake_agent.py` is built (session 2); assignment and fallback come next |
+| `src/agents/` | The agents: `intake_agent.py`, `roster_agent.py`, `fallback_agent.py`, plus `messages.py` (shared message format) |
+| `src/desk.py` | Runs one ping end to end on a simulated clock and builds the timeline |
+| `src/run_desk.py` | Prints one ping's timeline in the terminal |
+| `src/simulate_day.py` | Runs all 20 pings and writes `reports/run_summary.md` |
+| `reports/` | Generated reports (`run_summary.md`); don't edit by hand |
 | `src/config.py` | Settings, including `MODE` (mock/live) |
 | `src/run_intake.py` | Plays one test ping as a conversation in the terminal |
 | `mock_teams/` | A fake chat window standing in for MS Teams, for demos |
 | `data/` | Synthetic data: `roster.csv`, `knowledge_base.csv`, `test_pings.csv`, `followups.csv` (see `data/README.md`) |
-| `evals/` | Automated scoring: `test_intake.py` grades the intake agent on all 20 test pings |
+| `evals/` | Automated scoring: `test_intake.py` (intake, dev + holdout), `test_assignment.py` (roster, hand-off, fallback ladder) |
 | `docs/adr/` | Architecture Decision Records: short notes on *why* we chose something |
 | `.github/workflows/` | GitHub Actions: automatic checks on every push |
 
 ## Roadmap (5 sessions; sessions 2-5 are a proposal)
 1. **Done:** project memory, folders, synthetic data, placeholder README.
 2. **Done:** intake agent (mock mode): greet, ask for missing details, route via the knowledge base,
-   priority, draft ticket. Scorecard: team 20/20, priority 20/20, first reply under 60s 20/20.
-3. Assignment agent: shift-aware round-robin (with handover rule), fallback timers (dispatcher at
-   +3 min, team lead at +8 min), ticket moves from "New - unassigned" to assigned.
-4. Mock Teams chat demo; extend the evals to assignment and fallback.
+   priority, draft ticket. Scorecard: team 20/20, priority 20/20, first reply under 60s 20/20;
+   holdout (unseen): team 8/10, priority 10/10, first reply 10/10.
+3. **Done:** Roster Agent (shift lookup, handover, midnight, round-robin), agent-to-agent messages,
+   Fallback Agent (dispatcher +3 min, team lead +8 min), end-to-end timeline, fortnight simulation report.
+   Assignment scorecard: 20/20 right on-shift engineer, handover 2/2, ladder 20/20, PING009 02:18/02:23,
+   round-robin fair, boundaries 8/8.
+4. Show the results on GitHub (run summary, scorecards); mock Teams chat demo.
 5. Live-mode switch (Claude API for the language parts, no keys in the repo), GitHub Actions, final README.
 
 ## Handy commands
 - Rebuild the roster: `python3 data/generate_roster.py`
 - List the test pings: `python3 -m src.run_intake`
 - Play one conversation: `python3 -m src.run_intake PING006` (add `--no-profile` to make it ask name/site; `all` plays all 20)
-- Run the scorecard: `python3 -m evals.test_intake`
+- Run the intake scorecard: `python3 -m evals.test_intake`
+- Run the assignment scorecard: `python3 -m evals.test_assignment`
+- Run every test: `python3 -m unittest discover -s evals -t . -p "test_*.py"`
+- One ping end to end (timeline): `python3 -m src.run_desk PING009` (`all` runs all 20)
+- Simulate the fortnight and write the report: `python3 -m src.simulate_day`

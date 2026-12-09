@@ -11,7 +11,9 @@ What it does, in plain English
    than guesses (see docs/adr/0002-ask-dont-guess.md).
 5. Works out priority P1-P4 from impact x urgency.
 6. Builds a draft ServiceNow-style ticket (a Python dict, printed as JSON) with status
-   "New - unassigned". Assigning it to an engineer is the next agent's job (session 3).
+   "New - unassigned".
+7. Hands the ticket to the Roster Agent with an "assign_ticket" message, records the reply in the
+   ticket, and tells the user who is handling it (session 3).
 
 How this file is organised
 --------------------------
@@ -31,6 +33,7 @@ import time
 from pathlib import Path
 
 from src import config
+from src.agents.messages import make_message
 
 
 # =============================================================================
@@ -307,7 +310,7 @@ class MockBrain:
 
     def write_reply(self, kind, first_name=None, opening=False, field=None, retry=False,
                     after_unsure=False, candidates=None, application=None, ticket=None):
-        """Write the agent's next chat message. kind is 'ask' or 'done'."""
+        """Write the agent's next chat message. kind is 'ask', 'done' or 'assigned'."""
         parts = []
 
         # How the message starts
@@ -343,6 +346,12 @@ class MockBrain:
                 if ticket["needs_dispatcher_review"]:
                     parts.append("A human dispatcher will double-check the details I couldn't confirm.")
             parts.append("An engineer will pick it up shortly and I'll keep you posted here.")
+        elif kind == "assigned":
+            parts = [f"Update on {ticket['number']}: {ticket['assigned_to']} from the "
+                     f"{ticket['assignment_group']} team has it and will contact you shortly."]
+        elif kind == "to_human":
+            parts = [f"Update on {ticket['number']}: a dispatcher, {ticket['assigned_to']}, is "
+                     "picking this up and will contact you shortly."]
 
         return " ".join(parts)
 
@@ -546,3 +555,35 @@ class IntakeAgent:
             "work_notes": notes,
             "chat_transcript": list(self.transcript),
         }
+
+    # ---- hand-off to the Roster Agent (session 3) -----------------------------------
+    def assignment_request(self, when):
+        """The message this agent sends to the Roster Agent once the ticket is ready."""
+        t = self.ticket
+        return make_message(
+            when, "Intake Agent", "Roster Agent", "agent",
+            f"Please assign {t['number']} ({t['assignment_group']}, {t['priority']}): "
+            f"\"{t['short_description']}\" Time now: {when:%Y-%m-%d %H:%M} IST.",
+            {"request": "assign_ticket", "ticket_number": t["number"], "team": t["assignment_group"],
+             "priority": t["priority"], "when": when})
+
+    def record_assignment(self, reply, when):
+        """
+        Store the Roster Agent's reply in the ticket and return the chat message for the user
+        (or None if nobody could be assigned).
+        """
+        data = reply["data"]
+        t = self.ticket
+        t["assigned_at"] = when.strftime("%Y-%m-%d %H:%M:%S")
+        if data["status"] in ("assigned", "to_dispatcher"):
+            owner = data["engineer"] if data["status"] == "assigned" else data["dispatcher"]
+            t["assigned_to"] = owner["name"]
+            t["assigned_to_id"] = owner["person_id"]
+            t["assigned_shift"] = f"{data['shift_name']} shift of {data['shift_date']:%Y-%m-%d}"
+            t["state"] = "Assigned - awaiting acknowledgement"
+            t["work_notes"].append(data.get("reason", reply["text"]))
+            first_name = self.details["name"].split()[0] if self.details["name"] else None
+            kind = "assigned" if data["status"] == "assigned" else "to_human"
+            return self.brain.write_reply(kind, first_name=first_name, ticket=t)
+        t["work_notes"].append(reply["text"])
+        return None
